@@ -1,0 +1,80 @@
+{
+  "projectType": "api-service",
+  "projectName": "Cafe Acacias E-commerce API",
+  "projectDescription": "A Strapi-powered headless e-commerce backend API for Cafe Acacias, providing RESTful endpoints for products, categories, orders, addresses, wishlists, and user authentication.",
+  "theme": "almond",
+  "primaryColor": "#5049fc",
+  "lightColor": "#a49cfc",
+  "darkColor": "#242365",
+  "navigation": {
+    "tabs": [
+      {
+        "tab": "Documentation",
+        "groups": [
+          {
+            "group": "Get Started",
+            "pages": ["introduction", "quickstart", "authentication"]
+          },
+          {
+            "group": "Configuration",
+            "pages": ["configuration/environment", "configuration/database", "configuration/email"]
+          },
+          {
+            "group": "Guides",
+            "pages": ["guides/deployment", "guides/payment-integration"]
+          }
+        ]
+      },
+      {
+        "tab": "API Reference",
+        "groups": [
+          {
+            "group": "Overview",
+            "pages": ["api-reference/overview"]
+          },
+          {
+            "group": "Resources",
+            "pages": [
+              "api-reference/products",
+              "api-reference/categories",
+              "api-reference/orders",
+              "api-reference/addresses",
+              "api-reference/wishlists"
+            ]
+          },
+          {
+            "group": "Auth",
+            "pages": ["api-reference/auth"]
+          }
+        ]
+      }
+    ]
+  },
+  "keyFeatures": [
+    "Product catalog with categories, media gallery, and stock management",
+    "Order management with multi-step status workflow (created → confirmed → preparing → shipped → delivered)",
+    "Payment integration with Bold payment gateway and SHA-256 integrity hashing",
+    "User authentication via JWT with registration supporting firstName and lastName fields",
+    "Wishlist management per user",
+    "Address book with full shipping address details",
+    "Email notifications via Nodemailer/SMTP",
+    "PostgreSQL database with connection pooling"
+  ],
+  "publicApiSurface": [
+    "GET /api/products — List all products",
+    "GET /api/products/:id — Get a single product",
+    "POST /api/products — Create a product",
+    "PUT /api/products/:id — Update a product",
+    "DELETE /api/products/:id — Delete a product",
+    "GET /api/categories — List all categories",
+    "GET /api/orders — List all orders",
+    "POST /api/orders — Create an order",
+    "POST /api/payment-order — Create order with payment hash (Bold integration)",
+    "GET /api/addresses — List user addresses",
+    "POST /api/addresses — Create a shipping address",
+    "GET /api/wishlists — List wishlist items",
+    "POST /api/wishlists — Add item to wishlist",
+    "POST /api/auth/local/register — Register a new user",
+    "POST /api/auth/local — Login and get JWT token"
+  ]
+}
